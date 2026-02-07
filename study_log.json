@@ -1,0 +1,1459 @@
+{
+  "completed_days": [],
+  "subject_progress": {
+    "DSA": 0,
+    "OS": 0,
+    "DBMS": 0
+  },
+  "task_history": [
+    {
+      "date": "2026-02-07",
+      "plan": {
+        "Monday": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Tue": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Wed": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Thu": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Fri": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Sat": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ]
+      }
+    },
+    {
+      "date": "2026-02-07",
+      "plan": {
+        "Monday": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Tue": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Wed": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Thu": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Fri": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Sat": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ]
+      }
+    },
+    {
+      "date": "2026-02-07",
+      "plan": {
+        "Monday": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Tue": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Wed": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Thu": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Fri": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Sat": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ]
+      }
+    },
+    {
+      "date": "2026-02-07",
+      "plan": {
+        "Monday": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Tue": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Wed": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Thu": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Fri": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Sat": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ]
+      }
+    },
+    {
+      "date": "2026-02-07",
+      "plan": {
+        "Monday": [
+          [
+            "DSA",
+            2
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            2
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Tue": [
+          [
+            "DSA",
+            2
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            2
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Wed": [
+          [
+            "DSA",
+            2
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            2
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Thu": [
+          [
+            "DSA",
+            2
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            2
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Fri": [
+          [
+            "DSA",
+            2
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            2
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Sat": [
+          [
+            "DSA",
+            2
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            2
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ]
+      }
+    },
+    {
+      "date": "2026-02-07",
+      "plan": {
+        "Monday": [
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ],
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ]
+        ],
+        "Tue": [
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ],
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ]
+        ],
+        "Wed": [
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ],
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ]
+        ],
+        "Thu": [
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ],
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ]
+        ],
+        "Fri": [
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ],
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ]
+        ],
+        "Sat": [
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ],
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ]
+        ]
+      }
+    },
+    {
+      "date": "2026-02-07",
+      "plan": {
+        "Monday": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Tue": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Wed": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Thu": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Fri": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Sat": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ]
+      }
+    },
+    {
+      "date": "2026-02-07",
+      "plan": {
+        "Monday": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Tue": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Wed": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Thu": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Fri": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Sat": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ]
+      }
+    },
+    {
+      "date": "2026-02-07",
+      "plan": {
+        "Monday": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Tue": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Wed": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Thu": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Fri": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ],
+        "Sat": [
+          [
+            "DSA",
+            1
+          ],
+          [
+            "DSA Revision",
+            0.5
+          ],
+          [
+            "OS",
+            1
+          ],
+          [
+            "OS Revision",
+            0.5
+          ],
+          [
+            "DBMS",
+            1
+          ],
+          [
+            "DBMS Revision",
+            0.5
+          ]
+        ]
+      }
+    }
+  ]
+}
