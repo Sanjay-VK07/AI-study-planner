@@ -1,5 +1,9 @@
 #  AI Study Planner Pro MAX  
 ### Space-Themed Adaptive Study Scheduler for Engineering Students
+##  Live Demo
+
+   Streamlit App:  
+https:/ai-study-planner-hvkvnz5f8xhbymvtflroon.streamlit.app/
 
 AI Study Planner Pro MAX is an intelligent study planning system designed to help engineering students manage multiple technical subjects effectively.  
 Unlike traditional planners, it generates adaptive weekly schedules by considering subject difficulty, deadlines, weakness levels, and cognitive load.
